@@ -1,0 +1,147 @@
+/*packages*/
+
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f6fc;
+            color: #263445;
+        }
+
+        header {
+            background: #04052c;
+            color: white;
+            text-align: center;
+            padding: 30px;
+           
+        }
+
+        header h1 {
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        .container {
+            max-width: 650px;
+            width: 92%;
+            margin: 35px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            text-align: center;
+            color: #073c78;
+            margin-bottom: 12px;
+        }
+
+        .description {
+            text-align: center;
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin: 15px 0 7px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccd5df;
+            border-radius: 7px;
+            font-size: 15px;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #073c78;
+        }
+
+        textarea {
+            height: 100px;
+            resize: vertical;
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            margin-top: 25px;
+            background: #ff625a;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #073c78;
+        }
+
+        .back-link {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            color: #073c78;
+            text-decoration: none;
+        }
+
+        footer {
+            background: #073c78;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px 15px;
+            }
+
+            header h1 {
+                font-size: 23px;
+            }
+        }
+
+        /*logo*/
+
+.header{
+    display: flex;
+    align-items: center;
+    gap: 0px;
+}
+
+.header .photologo img {
+    width: 200px;
+    height: 150px;
+    object-fit: contain;
+    padding: 4px;
+}
+
+
+.about-header .photologo img {
+    width: 200px;
+    height: 150px;
+    object-fit: contain;
+    padding: 4px;
+}
+
+.topbar {
+    background: #063477;
+    color: white;
+    padding: 8px 4%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+}

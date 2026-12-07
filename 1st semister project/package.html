@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="package.css">
+    <title>AirRite Travels - Package Booking</title>
+</head>
+
+<body>
+    <!-- TOP BAR -->
+<div class="topbar">
+    <span>☎ +94 743861631</span>
+    <span>✉ airritrtravels@gmail.com</span>
+    <span>📍 Colombo Road, Mawanella</span>
+</div>
+
+<header>
+    <h1>AIRRITE TRAVELS</h1>
+    <p>Explore the World With Us</p>
+</header>
+
+<div class="container">
+    
+
+    <h2>Travel Package Booking</h2>
+
+    <p class="description">
+        Complete the form below to send your package booking request.
+    </p>
+
+    <form action="https://formspree.io/f/xgayejpp"
+    
+   
+          method="POST">
+
+        <input type="hidden" name="_subject"
+               value="New AirRite Travels Package Booking">
+
+        <label>Full Name</label>
+        <input type="text" name="Full Name"
+               placeholder="Enter your full name" required>
+
+        <label>Email Address</label>
+        <input type="email" name="email"
+               placeholder="Enter your email" required>
+
+        <label>Phone Number</label>
+        <input type="tel" name="Phone Number"
+               placeholder="Enter your phone number" required>
+
+        <label>Select Destination</label>
+        <select name="Destination" required>
+            <option value="">Choose your destination</option>
+            <option>Dubai</option>
+            <option>Singapore</option>
+            <option>Malaysia</option>
+            <option>Thailand</option>
+            <option>Bali</option>
+            <option>Vietnam</option>
+            <option>Turkey</option>
+            <option>Other</option>
+        </select>
+
+        <label>Package Name</label>
+        <input type="text" name="Package Name"
+               placeholder="Enter package name">
+
+        <label>Travel Date</label>
+        <input type="date" name="Travel Date" required>
+
+        <label>Number of Adults</label>
+        <input type="number" name="Adults"
+               min="1" value="1" required>
+
+        <label>Number of Children</label>
+        <input type="number" name="Children"
+               min="0" value="0">
+
+        <label>Number of Travellers</label>
+        <input type="number" name="Number of Travellers"
+               min="1" value="1" required>
+
+        <label>Additional Message</label>
+        <textarea name="Message"
+                  placeholder="Write your requirements here"></textarea>
+
+        <button type="submit">
+            SEND BOOKING REQUEST
+        </button>
+
+    </form>
+
+    <a href="index.html" class="back-link">
+        ← Back to Home
+    </a>
+
+</div>
+
+<footer>
+    <p>© 2026 AirRite Travels. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
